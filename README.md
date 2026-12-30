@@ -45,8 +45,8 @@ We measured quality, cost and time on the same dataset (30 tasks × 3 trials), a
 **Gate:** `baseline` is blocked on cost (0.01629 > 0.008), `cascade` on latency (p95 17.02 > 15), and `haiku` on quality and regressions. `hybrid` passes and is the approved baseline (28/30 tasks).
 
 **Pull requests** (base branch `lesson-5`, gate run by GitHub Actions):
-- [PR #3](https://github.com/yt314/research-evals/pull/3): `ACTIVE = "hybrid"`. ✅ Pass.
-- [PR #4](https://github.com/yt314/research-evals/pull/4): `ACTIVE = "haiku"`. ❌ Regression: `must_not_say 0.900 < 0.95; vital_covered 0.806 < 0.85; task_pass_rate 0.733 < 0.9`, plus 6 tasks that passed in hybrid and fail now (y01, t01, m05, m06, m07, m10).
+- [PR #3](https://github.com/rivky9523/research-evals/pull/3): `ACTIVE = "hybrid"`. ✅ Pass.
+- [PR #4](https://github.com/rivky9523/research-evals/pull/4): `ACTIVE = "haiku"`. ❌ Regression: `must_not_say 0.900 < 0.95; vital_covered 0.806 < 0.85; task_pass_rate 0.733 < 0.9`, plus 6 tasks that passed in hybrid and fail now (y01, t01, m05, m06, m07, m10).
 
 ## Screenshots
 
@@ -56,10 +56,10 @@ We measured quality, cost and time on the same dataset (30 tasks × 3 trials), a
 | Terminal output of `python gate.py --config baseline`: blocked on cost | ![gate baseline](screenshots/gate-baseline-blocked.png) |
 | Terminal output of `python gate.py --config cascade`: blocked on p95 latency | ![gate cascade](screenshots/gate-cascade-blocked.png) |
 | Terminal output of `python gate.py --config hybrid`: passed | ![gate hybrid](screenshots/gate-hybrid-passed.png) |
-| [PR #3](https://github.com/yt314/research-evals/pull/3), `ACTIVE = "hybrid"`: the gate passes | ![passed pr](screenshots/passed-pr-comment.png) |
-| [PR #3](https://github.com/yt314/research-evals/pull/3), Checks tab: the `gate` job succeeded | ![passed checks](screenshots/passed-pr-checks.png) |
-| [PR #4](https://github.com/yt314/research-evals/pull/4), `ACTIVE = "haiku"`: the gate blocks it on quality and regressions | ![blocked pr](screenshots/blocked-pr-comment.png) |
-| [PR #4](https://github.com/yt314/research-evals/pull/4), Checks tab: the `gate` job failed | ![blocked checks](screenshots/blocked-pr-checks.png) |
+| [PR #3](https://github.com/rivky9523/research-evals/pull/3), `ACTIVE = "hybrid"`: the gate passes | ![passed pr](screenshots/passed-pr-comment.png) |
+| [PR #3](https://github.com/rivky9523/research-evals/pull/3), Checks tab: the `gate` job succeeded | ![passed checks](screenshots/passed-pr-checks.png) |
+| [PR #4](https://github.com/rivky9523/research-evals/pull/4), `ACTIVE = "haiku"`: the gate blocks it on quality and regressions | ![blocked pr](screenshots/blocked-pr-comment.png) |
+| [PR #4](https://github.com/rivky9523/research-evals/pull/4), Checks tab: the `gate` job failed | ![blocked checks](screenshots/blocked-pr-checks.png) |
 
 ## How to run
 
